@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nick Slide Player</title>
+    <link rel="stylesheet" type="text/css" href="css/player.css" />
+    <script type="text/javascript" src="js/player.js"></script>
+</head>
+
+<body onload="load_player()">
+    <div id="nslide_viewer">
+
+        <div id="top_bar">
+            <div id="logo"></div>
+        </div>
+
+        <div id="main">
+		<!--p>hello world</p-->
+		<iframe id="main_container" src="slides/slide1.html"></iframe>
+        </div>
+
+        <div id="bottom_bar">
+            <div   id="BPlay"   class="glass">></div>
+            <input id="current_page" value="1" type="number" />
+            <div   id="BReplay" class="glass">Replay</div>
+            <div   id="BMute"   class="glass">Mute</div>
+            <div   id="BFullScreen" class="glass">Maximize</div>
+			<div   id="hidden_spring"></div>
+            <div   id="BPrev"   class="glass">Prev</div>
+            <div   id="BNext"   class="glass">Next</div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
